@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+dist/
+build/
+target/
+.idea/
+.vscode/
+.DS_Store
+*.log
